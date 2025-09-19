@@ -1,0 +1,77 @@
+.signup-page {
+  min-height: 100vh;
+  /* background: linear-gradient(106.55deg, #006676 2.18%, #035D76 13.15%, #1F0076 28.67%, #003176 71.64%, #76006C 86.96%, #6F036D 88.45%); */
+  background: url('/public/gradient.jpg'), linear-gradient(106.55deg, #006676 2.18%, #035D76 13.15%, #1F0076 28.67%, #003176 71.64%, #76006C 86.96%, #6F036D 88.45%), #FFFFFF;
+  
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.background-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 250px;
+  font-weight: 500;
+  background: linear-gradient(106.55deg, #9AF2FF 2.18%, #A0C7FF 25.89%, #D9CBFF 49.6%, #A0C7FF 71.64%, #FFB4F9 102.83%);
+  -webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+-webkit-text-fill-color: transparent;
+opacity: 1;
+  white-space: nowrap;
+  z-index: 0;
+  user-select: none;
+  
+}
+
+.form-container {
+  width: 100%;
+  max-width: 565px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 40px;
+  padding: 40px;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-control {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  border: none !important;
+  color: white !important;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.form-control:focus {
+  background-color: rgba(255, 255, 255, 0.25) !important;
+  box-shadow: none !important;
+  color: white !important;
+}
+
+.input-group-text {
+  background-color: transparent !important;
+  border: none !important;
+  color: white !important;
+}
+
+@media (max-width: 768px) {
+  .background-text {
+    font-size: 80px;
+  }
+
+  .form-container {
+    padding: 20px;
+  }
+}
